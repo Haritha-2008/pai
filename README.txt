@@ -11,13 +11,13 @@ The project demonstrates the complete machine learning pipeline, including data 
 👥 Team Members
 
 Sr. No| Role| Responsibility
-1| Team Leader| Project integration, GitHub management, README
-2| Member 1| Data Loading & Exploration
-3| Member 2| Data Cleaning
-4| Member 3| Data Encoding
-5| Member 4| Model Training
-6| Member 5| Evaluation & Visualization
-
+1| N Haritha| Project integration, GitHub management, README
+2| Patel Dev Jigneshkumar| Data Loading & Exploration
+3| N Haitha| Data Cleaning
+4| Mayank Gavaskar| Data Encoding
+5| Patel Ansh Shaileshkumar| Model Training
+6|Eswar Reddy | Evaluation
+7|Meetkumar|Visualization
 ---
 
 🎯 Problem Statement
