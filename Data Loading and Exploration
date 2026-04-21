@@ -1,0 +1,11 @@
+# Load dataset
+data = pd.read_csv("Titanic_train.csv")
+
+# Show data
+print(data.head())
+
+# Info
+print(data.info())
+
+# Summary
+print(data.describe())
